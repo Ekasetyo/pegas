@@ -4,11 +4,14 @@
 
 langkah awal setelah clone project ini:
 1. Buka terminal di kode editor (shell, commandpromt, bash, dll) lalu arahkan ke web>pegas
-2. Jalankan "composer install" untuk mengunduh semua library.
-3. Jalankan "npm run build"
-4. Jalankan "php artisan key:generate"
-5. Jalankan "php artian migrate"
-6. Jalankan "php artisan db:seed"
+2. Jalankan "composer install" untuk mengunduh semua library laravel.
+3. Jalankan "npm install" untuk mengunduh semua library vite.
+4. Jalankan "npm run build"
+5. Jalankan "cp .env.example .env"
+6. Jalankan "php artisan key:generate"
+7. Jalankan "php artian migrate"
+8. Jalankan "php artisan db:seed"
+9. Jalankan "php artisan storage:link"
 
 Untuk menjalankan web, lakukan langkah berikut:
 1. Setelah menyelesaikan langkah awal, masuk ke folder flask melalui terminal lalu ketikan python app.py
