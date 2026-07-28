@@ -10,3 +10,10 @@ langkah awal setelah clone project ini:
 5. Jalankan "php artian migrate"
 6. Jalankan "php artisan db:seed"
 
+Untuk menjalankan web, lakukan langkah berikut:
+1. Setelah menyelesaikan langkah awal, masuk ke folder flask melalui terminal lalu ketikan python app.py
+2. setelah flask berhasil jalan selanjutnya, buat terminal baru dan masuk kefolder pegas lalu ketikan php artisan serve.
+3. akses alamat ip yang tersedia pada php artisan serve.
+
+* Sebagai sample data untuk melakukan prediksi, gunakan Data_Latih_Prophet.xlsx untuk melakukan prediksi di menu prediksi didalam menu user.
+* pastikan indikator antara web dan flask berhasil terhubung. Indikator ini ada pada menu prediksi didalam menu user
