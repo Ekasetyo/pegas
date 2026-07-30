@@ -10,8 +10,8 @@ langkah awal setelah clone project ini:
 4. Jalankan "npm run build"
 5. Jalankan "cp .env.example .env"
 6. Jalankan "php artisan key:generate"
-7. Jalankan "php artian migrate"
-8. Jalankan "php artisan db:seed"
+7. Jalankan "php artian migrate" (Untuk membuat tabel database)
+8. Jalankan "php artisan db:seed" (Untuk mengisi akun demo menu admin)
 9. Jalankan "php artisan storage:link"
 
 Untuk menjalankan web, lakukan langkah berikut:
