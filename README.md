@@ -1,6 +1,7 @@
-* untuk akses menu admin, jalankan migrasi dan seeder yang ada di dalam file.
+* untuk akses menu admin, jalankan migrasi dan seeder yang ada di dalam file. (akun demo admin dan password ada pada file DatabaseSeeder.php)
 * untuk akses menu user siahkan buat akun dengan email masing masing dan verifikasi akun melalui gmail.
 * penjelasan dan guide pada menu user sudah tersedia pada menu user di bagian menu bantuan.
+
 
 langkah awal setelah clone project ini:
 1. Buka terminal di kode editor (shell, commandpromt, bash, dll) lalu arahkan ke web>pegas
